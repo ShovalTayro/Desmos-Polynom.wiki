@@ -17,6 +17,7 @@ void drawFunctions(int width, int height, Range rx, Range ry, int resolution)- d
 For example :
 for the function f(x)= div(plus(-1.0x^4+2.4x^2+3.1 , 0.1x^5-1.2999999999999998x+5.0) , -1.0x^4+2.4x^2+3.1) , and the given parameters weight=1000, height=600, resolution=500 , Range rx = new Range(-10,10) , Range ry = new Range(-5,15);
 the function that draw is :
+<img width="756" alt="פונקציה" src="https://user-images.githubusercontent.com/57350330/70455742-7c000400-1ab5-11ea-98ac-a9bec52b77e6.png">
 
 void drawFunctions(String json_file) – read from the given file the width , height , range x&y , resolution , and draw the function using the method above. 
 String toString() – returns the complex_function in a String.
