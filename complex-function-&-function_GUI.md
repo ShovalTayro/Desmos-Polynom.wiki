@@ -22,7 +22,11 @@ the function that draw is :
 <img width="756" alt="פונקציה" src="https://user-images.githubusercontent.com/57350330/70455742-7c000400-1ab5-11ea-98ac-a9bec52b77e6.png">
 
 void drawFunctions(String json_file) – read from the given file the width , height , range x&y , resolution , and draw the function using the method above. 
+for example:
+<img width="1152" alt="ציור מקובץ" src="https://user-images.githubusercontent.com/57803367/70504448-7e527480-1b2e-11ea-8bf0-378b2b0984c5.png">
+
 String toString() – returns the complex_function in a String.
+
 Boolean equals(Object obj) – check if our complex-function and the given object are equals or not. 
 It is hard to define whether two complex function are really equals or not.
  You can have one function without operation and the other with operation and they are equals,  for example : cf1=x^2 , cf2 = mul(x,x)
