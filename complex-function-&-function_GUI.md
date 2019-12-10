@@ -13,6 +13,8 @@ The value that given from th function  f(x)= div(plus(-1.0x^4+2.4x^2+3.1 , 0.1x^
 function initFromString(String s) – returns a complex function from the form "operation (f1,f2)" from a given string . 
 function initFromFile(String file) – Init a new collection of functions  from a given file.
 void saveToFile(String file) – save a collection of complex function to"filename.txt".
+<img width="1152" alt="שמירת בקובץ" src="https://user-images.githubusercontent.com/57803367/70504350-49deb880-1b2e-11ea-9ade-7e32d27e1872.png">
+
 void drawFunctions(int width, int height, Range rx, Range ry, int resolution)- draw a function in a canvas that his size is the given width,height , in x&y range – max and min.using the  given resolution to draw points and put a line between them using stdDraw class.
 For example :
 for the function f(x)= div(plus(-1.0x^4+2.4x^2+3.1 , 0.1x^5-1.2999999999999998x+5.0) , -1.0x^4+2.4x^2+3.1) , and the given parameters weight=1000, height=600, resolution=500 , Range rx = new Range(-10,10) , Range ry = new Range(-5,15);
